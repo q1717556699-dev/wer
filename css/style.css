@@ -1,0 +1,161 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Noto Sans TC", sans-serif;
+}
+
+body {
+    background-color: #eae5f7;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: #441f6e;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* ===== 首頁 ===== */
+.hero {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.hero img {
+    width: 400px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-left: auto;
+}
+
+.hero-text h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.home-boxes {
+    display: flex;
+    margin-top: 50px;
+}
+
+.home-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    font-size: 1.6rem;
+    font-weight: bold;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.7);
+}
+
+.box-main {
+    flex: 0 0 100%;
+    height: 200px;
+    background-image: url("../image/7787.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.box-left {
+    flex: 0 0 70%;
+    height: 160px;
+    background-image: url("../image/7790.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.box-right {
+    flex: 0 0 30%;
+    height: 160px;
+    background-image: url("../image/7789.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* ===== 作品 ===== */
+.works {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.work-item {
+    flex: 0 0 calc(50% - 20px);
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.work-item img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* ===== 關於我 ===== */
+.about-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+/* ===== RWD ===== */
+@media screen and (max-width: 800px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero img {
+        width: 100%;
+        height: auto;
+    }
+
+    .work-item {
+        flex: 0 0 100%;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .home-boxes {
+        flex-direction: column;
+    }
+
+    .box-main,
+    .box-left,
+    .box-right {
+        flex: 0 0 100%;
+    }
+}
